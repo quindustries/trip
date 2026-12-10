@@ -1,0 +1,133 @@
+# Photo credits
+
+Photos from Wikimedia Commons, resized and cropped for the app. Each is used under the licence shown.
+
+- `img/d-chatamari.jpg`: Raunak Maskay, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Meat_Chatamari.jpg>
+- `img/d-chiya.jpg`: Gaurav Dhwaj Khadka, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Chiya_Roti.jpg>
+- `img/d-choila.jpg`: Rajivkilanashrestha, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Chhwela.jpg>
+- `img/d-dal-bhat.jpg`: Gaurav Dhwaj Khadka, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Dal_Bhat_Tarkari_Machha.jpg>
+- `img/d-juju-dhau.jpg`: Sanjib Chaudhary, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Making_of_Juju_dhau,_the_king_of_curds.jpg>
+- `img/d-laphing.jpg`: Gaurav Dhwaj Khadka, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Laphing.jpg>
+- `img/d-momo.jpg`: Kushal Goyal, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Momo_nepal.jpg>
+- `img/d-samay-baji.jpg`: Shristi24, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Samay_Baji_-_Newar_Culture.jpg>
+- `img/d-sekuwa.jpg`: Gaurav Dhwaj Khadka, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Sekuwa.jpg>
+- `img/d-sel-roti.jpg`: Swapnil Acharya, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Sel_Roti.jpg>
+- `img/d-thakali-thali.jpg`: Pratiti090, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Nepali_Thali-_Blue_Poppy_Thakali,_Kolkata-West_Bengal-DSC025.jpg>
+- `img/d-thukpa.jpg`: m-louis from Osaka, CC BY-SA 2.0, <https://commons.wikimedia.org/wiki/File:Thukpa,_Tibetan_noodle_in_Osaka,_Japan.jpg>
+- `img/d-til-laddu-and-chaku.jpg`: Gaurav Dhwaj Khadka, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Til_Ko_Laddu.jpg>
+- `img/d-woh-bara.jpg`: Janak Bhatta, CC BY 4.0, <https://commons.wikimedia.org/wiki/File:Bara_(72062).jpg>
+- `img/d-yomari.jpg`: Raunak Maskay, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Yomari_double.jpg>
+- `img/e-bandipurinn.jpg`: Sgroey, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:The_Old_Inn_Bandipur.jpg>
+- `img/e-bhojan.jpg`: Gerd Eichmann, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Kathmandu-Dinner_26-in_Bhojan_Griha-Musiker-2014-gje.jpg>
+- `img/e-boudharoof.jpg`: Bijay Chaurasia, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Boudhanath_Stupa_view_from_Kapan_Height-IMG_9815.jpg>
+- `img/e-busybee.jpg`: Anil Senchuri, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Lakeside-_Pokhara.jpg>
+- `img/e-cafedutemple.jpg`: Bijay Chaurasia, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Old_Nepali_Newar_Peoples_wearing_traditional_hat-_Dhaka_Topi-Patan_Durbar_Square-2061.jpg>
+- `img/e-concerto.jpg`: Saddam19, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Aerial_View_of_Lakeside_Pokhara_from_Hotel_%E2%80%93_18_April_2026.jpg>
+- `img/e-dhokaima.jpg`: Sanjib Chaudhary, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Patan_Gate_aka_Patan_Dhoka.jpg>
+- `img/e-honacha.jpg`: SristiAwasthi21, CC0, <https://commons.wikimedia.org/wiki/File:Bara_%E2%80%93_Traditional_Newari_Lentil_Pancake_of_Nepal.jpg>
+- `img/e-jimbu.jpg`: Raunak Maskay, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Thakali_Khana.jpg>
+- `img/e-jujudhau.jpg`: Gaurav Dhwaj Khadka, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Juju_Dhau_1.jpg>
+- `img/e-kaiser.jpg`: Grentidez, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Kaiser_Mahal_(palace).JPG>
+- `img/e-kcs.jpg`: Ralf Lotys (Sicherlich), CC BY 3.0, <https://commons.wikimedia.org/wiki/File:2009-03_Sauraha_07.jpg>
+- `img/e-krishnarpan.jpg`: BhattaraiAbhishek, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Dwarika%C2%B4s_hotel_kathmandu.jpg>
+- `img/e-moksh.jpg`: Shadow Ayush, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Mipwa_Lakhey_performing,_Patan,_Lalitpur,_Nepal.jpg>
+- `img/e-moondance.jpg`: Pritesh Raj Chaudhary, CC0, <https://commons.wikimedia.org/wiki/File:Lakeside_Pokhara_2025.jpg>
+- `img/e-newalahana.jpg`: Sufe, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Newari_Foods.jpg>
+- `img/e-nyatapolacafe.jpg`: shankar s. from Poona (pune), India, India, CC BY 2.0, <https://commons.wikimedia.org/wiki/File:Nyatapola_temple_in_the_Taumadhi_Square_(49740557988).jpg>
+- `img/e-or2k.jpg`: Vyacheslav Argenberg, CC BY 4.0, <https://commons.wikimedia.org/wiki/File:Kathmandu,_Nepal,_Thamel_buildings.jpg>
+- `img/e-or2kpkr.jpg`: Saddam19, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Lakeside_Pokhara_at_Night.jpg>
+- `img/e-riverbank.jpg`: Manisamg, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Sunset_in_Sauraha_manish.JPG>
+- `img/e-roadhouse.jpg`: Shadow Ayush, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bunga_Dyah,_Pulchowk,_Patan,_Lalitpur.jpg>
+- `img/e-soma.jpg`: Leon petrosyan, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Lalitpur_2,_street_view.jpg>
+- `img/e-swotha.jpg`: Carlos Felipe Pardo from Bogota, Colombia, CC BY 2.0, <https://commons.wikimedia.org/wiki/File:Swotha_Square,_Patan,_Nepal_2024-04-14_11.21.12_(53652786046).jpg>
+- `img/e-thakalipkr.jpg`: Trilok Neupane, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Traditional_food_of_Nepal.jpg>
+- `img/e-villagecafe.jpg`: Gaurav Dhwaj Khadka, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Newari_Khaja_Set_1.jpg>
+- `img/e-yangling.jpg`: Sarkar Sayantan, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Steamed_momos_-_Tibetan_cuisine.jpg>
+- `img/h-babermahal.jpg`: Ashim nep, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Baber_mahal.jpg>
+- `img/h-bandipurmr.jpg`: Bijay Chaurasia, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bandipur,_Nepal-WLV-1911.jpg>
+- `img/h-barahi.jpg`: Gerd Eichmann, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Pokhara-03c-Hotel_Barahi-Ausblick-Berge-2015-gje.jpg>
+- `img/h-barahijungle.jpg`: Sushila Gurung, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Spotted_Deers_at_Meghauli,_Chitwan_National_Park.jpg>
+- `img/h-bhadgaon.jpg`: Rajesh Dhungana, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bhairav,_Nyatapole_Dewal_Taumadhi_Tole_Bhaktapur_Nepal_Rajesh_Dhungana.jpg>
+- `img/h-buddhamaya.jpg`: Ricky Partel, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Maya_Devi_Temple_(birth_place_of_Gautam_Buddha).jpg>
+- `img/h-clubhim.jpg`: Bandana kc, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:The_Nagarkot_Photography_Experiences.JPG>
+- `img/h-dwarikas.jpg`: simonsimages, CC BY 2.0, <https://commons.wikimedia.org/wiki/File:The_Dwarika%27s_Hotel,_Kathmandu_Pigeon_4531123210.jpg>
+- `img/h-dwarikasdh.jpg`: Shadow Ayush, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Hajar_Sidhi,_Dhulikhel,_Nepal.jpg>
+- `img/h-fishtail.jpg`: Rudolph.A.furtado, CC0, <https://commons.wikimedia.org/wiki/File:World_Famous_%27Fish_Tail_Lodge%27_hotel_in_Pokhara..jpg>
+- `img/h-fort.jpg`: Bijay chaurasia, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Nagarkot_hill-2539.jpg>
+- `img/h-gaida.jpg`: TheNissassa, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Tharu_Food_Festival,_Sauraha,_Nepal.jpg>
+- `img/h-gaunghar.jpg`: Liznann, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bandipur_Tanahun,_Nepal.jpg>
+- `img/h-greenpark.jpg`: Sabina Bajracharya, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Beautiful_sunset_view_from_Sauraha,_Chitwan.jpg>
+- `img/h-heritage.jpg`: Gerd Eichmann, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bhaktapur-Taumadhi_Tole-34-Tempelwagen-2013-gje.jpg>
+- `img/h-himalaya.jpg`: Rajesh Dhungana, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Sundari_Chowk_Patan_Durbar_Square_Patan_Lalitpur_Nepal_Rajesh_Dhungana_(5).jpg>
+- `img/h-hokke.jpg`: Alexey Komarov, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Cambodian_Monastery_in_Lumbini,_2019-04-09.jpg>
+- `img/h-hyatt.jpg`: Phdswaindia, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Hyatt_Regency_Kathmandu_Hotel.jpg>
+- `img/h-innpatan.jpg`: Bijay Chaurasia, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Entrance_Wall_of_Patan_museum-Patan_Durbar_Square-2053.jpg>
+- `img/h-kantipur.jpg`: Gerd Eichmann, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Kathmandu-Hotel-10-Kantipur_Temple_House-Garten-2014-gje.jpg>
+- `img/h-kasara.jpg`: John Pavelka from Austin, TX, USA, CC BY 2.0, <https://commons.wikimedia.org/wiki/File:Deep_in_Elephant_Grass_(3873367924).jpg>
+- `img/h-kgh.jpg`: Sergey Ashmarin, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Thamel_streets_-_Kathmandu,_Nepal_-_panoramio_(1).jpg>
+- `img/h-meghauli.jpg`: Steve Hicks from Liverpool, UK, CC BY 2.0, <https://commons.wikimedia.org/wiki/File:Sunset_at_Chitwan_(2473386442).jpg>
+- `img/h-middlepath.jpg`: Rojeek5, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Lakeside_View.jpg>
+- `img/h-newachen.jpg`: shankar s. from Poona (pune), India, India, CC BY 2.0, <https://commons.wikimedia.org/wiki/File:The_Lalitpur_Patan_Museum_displays_the_traditional_sacred_art_of_Nepal_(49627087017).jpg>
+- `img/h-oldinn.jpg`: Shrestha Aajib, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Heaven_is_myth;_Nepal_is_Real._Bandipur_-_Heaven_on_Earth.jpg>
+- `img/h-pavilions.jpg`: calflier001, CC BY-SA 2.0, <https://commons.wikimedia.org/wiki/File:MOUNTAIN_RICE_TERRACES_POKHARA_NEPAL_FEB2013_(8503862726).jpg>
+- `img/h-shanker.jpg`: Super cool75, CC BY 3.0, <https://commons.wikimedia.org/wiki/File:Shanker.jpg>
+- `img/h-summit.jpg`: Nidhi Pradhan, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Vishwanath_Temple_of_Patan,Nepal.jpg>
+- `img/h-swothahomes.jpg`: Shadow Ayush, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Swotha_Narayan_Temple,_Swotha_Square,_Patan.jpg>
+- `img/h-templetree.jpg`: Saddam19, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Lakeside_area_at_night_in_Pokhara..jpg>
+- `img/h-tibetintl.jpg`: Suyash.dwivedi, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Boudhanath_Buddhist_stup_panorama.jpg>
+- `img/h-tigermtn.jpg`: Jmhullot, CC BY 3.0, <https://commons.wikimedia.org/wiki/File:The_Annapurna_range_from_Pokhara.jpg>
+- `img/h-vivanta.jpg`: Shadow Ayush, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Taleju_temple,_Patan_Durbar_Square.jpg>
+- `img/h-waterfront.jpg`: Iamavinashk, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Phewa_Lake_of_Pokhara_city.jpg>
+- `img/p-annapurnacc.jpg`: Saddam19, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Annapurna_Cable_Car_Pokhara.jpg>
+- `img/p-asan.jpg`: Gerd Eichmann, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Kathmandu-Asan-Annapurna-02-2007-gje.jpg>
+- `img/p-bazaar.jpg`: Rajesh Dhungana, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Ganesh_Temple_Bandipur_Bandipur_VDC_Tanahau_Gandak_Pradesh_Nepal_Rajesh_Dhungana.jpg>
+- `img/p-begnas.jpg`: Mithunkunwar9, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Begnas_Lake_Pokhara.jpg>
+- `img/p-bhaktapur.jpg`: Bikram Pratap Singh, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:View_of_Bhaktapur_Durbar_Square.jpg>
+- `img/p-bishazari.jpg`: Subrat Adhikari, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bis_Hazari_Tal_October.jpg>
+- `img/p-boudha.jpg`: Sunuwargr, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Boudhanath_Stupa_%E2%80%93_A_Sacred_Buddhist_Monument_of_Kathmandu,_Nepal.jpg>
+- `img/p-bungamati.jpg`: Gerd Eichmann, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bungamati-72-Hauptplatz-kleine_Pagode-2014-gje.jpg>
+- `img/p-canoe.jpg`: Zenith Rauniyar, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Canoeing_at_Rapti_River_-_chitwan_national_park.jpg>
+- `img/p-chandragiri.jpg`: Chandragiri Cable Car, CC BY 4.0, <https://commons.wikimedia.org/wiki/File:Chandragiricablecar.jpg>
+- `img/p-changu.jpg`: Dhilung Kirat from Santa Barbara, CA, CC BY 2.0, <https://commons.wikimedia.org/wiki/File:Nepal_-_Changu_Narayan_(3566057331).jpg>
+- `img/p-chobhar.jpg`: Gerd Eichmann, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Chobhar-Adinath_Lokeshwar-08-2007-gje.jpg>
+- `img/p-davis.jpg`: Q-lieb-in, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:In_Gupteshwor_Cave.jpg>
+- `img/p-dhampus.jpg`: Gerd Eichmann, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Dhampus-16-Gehoeft-2013-gje.jpg>
+- `img/p-dreams.jpg`: Krish Dulal, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Garden_of_Dreams.jpg>
+- `img/p-everest.jpg`: Hiroki Ogawa, CC BY 3.0, <https://commons.wikimedia.org/wiki/File:8,848m_Everest_8,516m_Lhotse_Himalaya_Mountain_Flights_Nepal_-_panoramio.jpg>
+- `img/p-godawari.jpg`: Ricky Partel, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Godawari_botanical_garden_20180912_134354.jpg>
+- `img/p-golden.jpg`: jafsegal (Thanks for the 5 million views), CC BY 2.0, <https://commons.wikimedia.org/wiki/File:An_entrance_to_the_Golden_Temple_or_(Hiranya_Varna_Mahavihar)_Hiranyabarna_Mahavihar,_Patan_in_2015.jpg>
+- `img/p-jawalakhel.jpg`: Janak Bhatta, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Jawalakhel_chowk.jpg>
+- `img/p-jeep.jpg`: Pratap Baniya, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Jeep_Safari_Chitwan_2.jpg>
+- `img/p-jhamsikhel.jpg`: Abpaudel, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Sunset_seen_from_Lalitpur.jpg>
+- `img/p-kalinchowk.jpg`: Maneesa stha, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Kalinchowk_Cable_Car_pylons_Nepal_2017-12-01.jpg>
+- `img/p-kathdurbar.jpg`: Artha at English Wikipedia, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Basantapurpalace.JPG>
+- `img/p-kirtipur.jpg`: Bijay Chaurasia, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Bhawani_Shankar_Temple_in_Bagh_Bhairab_Temple-3883.jpg>
+- `img/p-kopan.jpg`: Irina Gelbukh, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Kopan_01.JPG>
+- `img/p-kumbheshwar.jpg`: Janak Bhatta, CC BY 4.0, <https://commons.wikimedia.org/wiki/File:Kumbheshwar_Temple_(66416).jpg>
+- `img/p-mahabouddha.jpg`: Ritesh Man Tamrakar, CC BY-SA 2.0, <https://commons.wikimedia.org/wiki/File:Mahaboudha_(9651389724).jpg>
+- `img/p-manakamana.jpg`: Megha, CC0, <https://commons.wikimedia.org/wiki/File:Manakamana_Cable_Car_tower.jpg>
+- `img/p-mayadevi.jpg`: Bibek Raj Pandeya, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:BRP_Lumbini_Mayadevi_temple.jpg>
+- `img/p-monastic.jpg`: Bijay Chaurasia, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Sri_Lankan_Monastery,_Lumbini_World_Heritage_Site_by_UNESCO_in_1997-IMG_7280.jpg>
+- `img/p-museum.jpg`: Anup Sadi, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:International_Mountain_Museum_gate,_Pokhara.jpg>
+- `img/p-nagarkot.jpg`: 松岡明芳, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:2015-03-18_Nagarkot_Hotel_Galaxy_DSCF2094.jpg>
+- `img/p-namobuddha.jpg`: Sherparinji, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Namobuddha,_kavre.jpg>
+- `img/p-panauti.jpg`: WrackAce, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Panauti_Core_Settlement.jpg>
+- `img/p-paragliding.jpg`: Rudolph.A.furtado, CC0, <https://commons.wikimedia.org/wiki/File:%27Tandem_Paragliding%27_over_Pokhara.(Tuesday_22-11-2011).JPG>
+- `img/p-pashupati.jpg`: Bijay Chaurasia, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Pashupatinath_Temple-2020.jpg>
+- `img/p-patan.jpg`: Nidhi Pradhan, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Patan_Durbar_Square_in_2023.jpg>
+- `img/p-peace.jpg`: PageantUpdatess, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Pokhara-Shanti-Stupa.jpg>
+- `img/p-pharping.jpg`: Ashim nep, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Dakshin_Kali_main_Temple.JPG>
+- `img/p-phewa.jpg`: Jmhullot, CC BY-SA 3.0, <https://commons.wikimedia.org/wiki/File:Phewa_lake,_Pokhara.jpg>
+- `img/p-phulchowki.jpg`: Shadow Ayush, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Phulchowki_Hill_and_Rainbow.jpg>
+- `img/p-poonhill.jpg`: Thapaliyashreeram, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Poon_hill_sunrise.jpg>
+- `img/p-ramkot.jpg`: Rajivkilanashrestha, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Mountain_view_from_Bandipur,_Nepal.jpg>
+- `img/p-sarangkot.jpg`: Q-lieb-in, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Sunset_flying_above_Himalayas.jpg>
+- `img/p-shivapuri.jpg`: Chainwit., CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Budhanilkantha_Narayan_Murti_(2023)_-_IMG_03.jpg>
+- `img/p-siddhagufa.jpg`: AndrewBokh, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Siddha_cave_12.jpg>
+- `img/p-swayambhu.jpg`: Nabin K. Sapkota, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Swayambhunath_2018.jpg>
+- `img/p-taudaha.jpg`: Nirmal Dulal, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Photowalk_WLE_2023_in_Nepal_-_July_8_-_6.jpg>
+- `img/p-thamel.jpg`: Saddam Hussain Ansari, CC BY 4.0, <https://commons.wikimedia.org/wiki/File:Thamel_at_Night_-_Kathmandu,_Nepal_(1).jpg>
+- `img/p-thanimai.jpg`: Maesi64, CC0, <https://commons.wikimedia.org/wiki/File:Bandipur_%E2%80%93_Thani_Mai_Temple_-_01.jpg>
+- `img/p-tharu.jpg`: Pratap Baniya, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Tharu_Dance_Sauraha_Chitwan_2018.jpg>
+- `img/p-walk.jpg`: Charles J. Sharp, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Indian_rhinoceros_(Rhinoceros_unicornis)_1.jpg>
+- `img/p-zoo.jpg`: Shadow Ayush, CC BY-SA 4.0, <https://commons.wikimedia.org/wiki/File:Central_zoo,_Jawalakhel.jpg>
