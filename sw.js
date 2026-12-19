@@ -1,5 +1,5 @@
 // Offline support for the Nepal trip app. The cache name changes with every build.
-const C = 'nepal-29eaae5a2d';
+const C = 'nepal-83ada0dd10';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
